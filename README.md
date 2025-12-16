@@ -1,5 +1,5 @@
 ## Hi there 👋
-(upcoming) My Résumé - https://sangvominh.github.io/
+(upcoming) My CV - https://sangvominh.github.io/
 <!--
 **sangvominh/sangvominh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
