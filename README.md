@@ -1,16 +1,13 @@
-## Hi there 👋
-(upcoming) My CV - https://sangvominh.github.io/
-<!--
-**sangvominh/sangvominh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Võ Minh Sang
 
-Here are some ideas to get you started:
+**Full-stack web developer** · Final-year Information Technology student at Saigon University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build web and mobile applications with TypeScript, React, NestJS and Spring Boot, and lead the technology team at Google Developer Groups on Campus SGU.
+
+### [sangvominh.github.io →](https://sangvominh.github.io)
+
+My projects, CV and contact details are all there.
+
+- **CV:** [English](https://sangvominh.github.io/cv.pdf) · [Tiếng Việt](https://sangvominh.github.io/cv-vi.pdf)
+- **Email:** [sang@minhsangdev.cv](mailto:sang@minhsangdev.cv)
+- **LinkedIn:** [sang-vo-minh](https://www.linkedin.com/in/sang-vo-minh/)
